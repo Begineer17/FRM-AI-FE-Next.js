@@ -1,0 +1,248 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FRM-AI Social Platform Design System - Financial Theme */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Core Brand Colors */
+    --background: 210 20% 98%;
+    --foreground: 220 39% 11%;
+
+    /* Financial UI Elements */
+    --card: 0 0% 100%;
+    --card-foreground: 220 39% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 39% 11%;
+
+    /* Primary - Financial Blue */
+    --primary: 219 90% 56%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 219 100% 70%;
+    
+    /* Financial States */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --success-glow: 142 86% 50%;
+    
+    --danger: 0 84% 60%;
+    --danger-foreground: 0 0% 100%;
+    --danger-glow: 0 94% 70%;
+    
+    --warning: 43 96% 56%;
+    --warning-foreground: 220 39% 11%;
+    --warning-glow: 43 100% 70%;
+
+    /* Secondary Elements */
+    --secondary: 226 24% 95%;
+    --secondary-foreground: 220 39% 11%;
+
+    --muted: 226 24% 95%;
+    --muted-foreground: 100 7% 46%;
+
+    --accent: 219 14% 93%;
+    --accent-foreground: 220 39% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Interactive Elements */
+    --border: 226 31% 89%;
+    --input: 226 31% 89%;
+    --ring: 219 90% 56%;
+
+    /* Trading Interface */
+    --bull: 142 76% 36%;
+    --bear: 0 84% 60%;
+    --neutral: 100 7% 46%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-success: linear-gradient(135deg, hsl(var(--success)), hsl(var(--success-glow)));
+    --gradient-danger: linear-gradient(135deg, hsl(var(--danger)), hsl(var(--danger-glow)));
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--muted)));
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(226 24% 98%) 100%);
+
+    /* Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(var(--primary) / 0.15);
+    --shadow-glow: 0 0 40px hsl(var(--primary-glow) / 0.3);
+    --shadow-card: 0 4px 20px -4px hsl(var(--foreground) / 0.08);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bouncy: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 39% 11%;
+    --sidebar-primary: 219 90% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 226 24% 95%;
+    --sidebar-accent-foreground: 220 39% 11%;
+    --sidebar-border: 226 31% 89%;
+    --sidebar-ring: 219 90% 56%;
+  }
+
+  .dark {
+    /* Dark Financial Theme */
+    --background: 8 14% 11%;
+    --foreground: 210 20% 98%;
+
+    --card: 220 39% 11%;
+    --card-foreground: 210 20% 98%;
+
+    --popover: 220 39% 11%;
+    --popover-foreground: 210 20% 98%;
+
+    --primary: 219 90% 56%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 219 100% 70%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --success-glow: 142 86% 50%;
+    
+    --danger: 0 84% 60%;
+    --danger-foreground: 0 0% 100%;
+    --danger-glow: 0 94% 70%;
+    
+    --warning: 43 96% 56%;
+    --warning-foreground: 220 39% 11%;
+    --warning-glow: 43 100% 70%;
+
+    --secondary: 30 41% 10%;
+    --secondary-foreground: 210 20% 98%;
+
+    --muted: 30 41% 10%;
+    --muted-foreground: 148 5% 57%;
+
+    --accent: 30 41% 15%;
+    --accent-foreground: 210 20% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 41% 15%;
+    --input: 30 41% 15%;
+    --ring: 219 90% 56%;
+
+    --bull: 142 76% 36%;
+    --bear: 0 84% 60%;
+    --neutral: 148 5% 57%;
+
+    /* Dark Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-success: linear-gradient(135deg, hsl(var(--success)), hsl(var(--success-glow)));
+    --gradient-danger: linear-gradient(135deg, hsl(var(--danger)), hsl(var(--danger-glow)));
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--muted)));
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(30 41% 12%) 100%);
+
+    /* Dark Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(0 0% 0% / 0.3);
+    --shadow-glow: 0 0 40px hsl(var(--primary-glow) / 0.2);
+    --shadow-card: 0 4px 20px -4px hsl(0 0% 0% / 0.25);
+
+    /* Sidebar Dark */
+    --sidebar-background: 220 39% 11%;
+    --sidebar-foreground: 210 20% 98%;
+    --sidebar-primary: 219 90% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 41% 15%;
+    --sidebar-accent-foreground: 210 20% 98%;
+    --sidebar-border: 30 41% 15%;
+    --sidebar-ring: 219 90% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-['Inter',system-ui,sans-serif];
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Financial UI Utilities */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-success {
+    background: var(--gradient-success);
+  }
+  
+  .gradient-danger {
+    background: var(--gradient-danger);
+  }
+  
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  
+  .shadow-elegant {
+    box-shadow: var(--shadow-elegant);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .transition-bouncy {
+    transition: var(--transition-bouncy);
+  }
+
+  /* Price Movement Colors */
+  .text-bull {
+    color: hsl(var(--bull));
+  }
+  
+  .text-bear {
+    color: hsl(var(--bear));
+  }
+  
+  .bg-bull {
+    background-color: hsl(var(--bull));
+  }
+  
+  .bg-bear {
+    background-color: hsl(var(--bear));
+  }
+
+  /* Interactive Elements */
+  .hover-lift {
+    @apply transition-smooth hover:transform hover:-translate-y-1 hover:shadow-elegant;
+  }
+  
+  .hover-glow {
+    @apply transition-smooth hover:shadow-glow;
+  }
+
+  /* Financial Card Styles */
+  .financial-card {
+    @apply gradient-card shadow-card rounded-xl border transition-smooth hover-lift;
+  }
+  
+  .trading-card {
+    @apply bg-card/50 backdrop-blur-sm border border-border/50 rounded-xl p-6 transition-smooth hover:border-primary/20 hover:shadow-card;
+  }
+}
