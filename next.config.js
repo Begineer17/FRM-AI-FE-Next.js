@@ -15,8 +15,6 @@ const nextConfig = {
   compress: true,
   poweredByHeader: false,
   generateEtags: false,
-  // Enable SWC minification
-  swcMinify: true,
   // Configure headers for security
   async headers() {
     return [

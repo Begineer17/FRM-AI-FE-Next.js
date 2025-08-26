@@ -6,12 +6,6 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
-import { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "Messages | FRM-AI",
-  description: "Stay connected with other traders and manage your conversations on FRM-AI.",
-};
 
 const conversations = [
   { 
